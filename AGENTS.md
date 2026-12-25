@@ -33,7 +33,7 @@ JDK 17 and Android SDK 36; see the [README](README.md).
 ./gradlew testRealDebugUnitTest assembleRealDebug assembleDemoDebug assembleRealRelease lintRealDebug
 ```
 
-Release builds remove unused code and resources, so keep `assembleRealRelease` in the check.
+Release builds remove unused code and resources, so keep `assembleRealRelease` in the check. It only proves that the app builds: after changing how taps or workers start, also tap the keys in a demo release build on an emulator. Android and Glance create some classes by name, and those need a rule in `app/proguard-rules.pro`.
 
 - Try interface changes in the demo app on an emulator. It has no network access.
 - Never run the real app's keys, or the scripts in `phase1/`, without the owner's permission: they move a real vacuum.
