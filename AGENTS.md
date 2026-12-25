@@ -11,6 +11,7 @@ A personal Android home screen widget that starts Roborock routines and pauses, 
 | Network or protocol | [docs/roborock-api.md](docs/roborock-api.md) |
 | Anything visual | [DESIGN.md](DESIGN.md), then "Look" in the spec |
 | What the product is for | [PRODUCT.md](PRODUCT.md) |
+| Picking up open work | [docs/next-steps.md](docs/next-steps.md). Claim a task there before starting |
 
 ## Never break these
 
