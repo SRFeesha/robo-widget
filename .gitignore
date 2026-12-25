@@ -1,0 +1,23 @@
+# Secrets and saved logins
+*.jks
+*.keystore
+*.p12
+keystore.properties
+secrets.properties
+.env*
+userdata*.json
+# Local machine
+local.properties
+.DS_Store
+.idea/
+*.iml
+# Build output
+.gradle/
+.kotlin/
+build/
+captures/
+*.apk
+*.aab
+# Python
+__pycache__/
+.venv/

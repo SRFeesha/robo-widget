@@ -1,0 +1,15 @@
+{
+  "name": "roborock-widget-dynamic-color",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "build:phone": "node build-phone.mjs",
+    "check": "node check.mjs"
+  },
+  "devDependencies": {
+    "@material/material-color-utilities": "0.4.0",
+    "dialkit": "3.0.2",
+    "esbuild": "^0.25.0"
+  }
+}

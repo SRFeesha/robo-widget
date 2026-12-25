@@ -1,0 +1,123 @@
+{
+  "note": "Generated with python-roborock 7.41.0 using fake credentials",
+  "localKey": "0123456789abcdef",
+  "mqtt": {
+    "u": "testUser",
+    "s": "testSession",
+    "k": "testK",
+    "url": "ssl://mqtt.example.com:8883",
+    "host": "mqtt.example.com",
+    "port": 8883,
+    "tls": true,
+    "username": "2657fcd1",
+    "password": "54120d1909f6c7c6"
+  },
+  "requests": [
+    {
+      "method": "get_status",
+      "requestId": 12345,
+      "timestamp": 1700000000,
+      "seq": 123456,
+      "random": 54321,
+      "protocol": 101,
+      "payload": "{\"dps\":{\"101\":\"{\\\"id\\\":12345,\\\"method\\\":\\\"get_status\\\",\\\"params\\\":[]}\"},\"t\":1700000000}",
+      "frameHex": "312e300001e2400000d4316553f10000650060cd75d0cc7be588661f01a212fcb60d6beb2cc7abec7dfb460f123abaa8f7c1749e39307b23d48dab10d077bd85816d986dc21cfda2fbf778441e893e19a2e78204c155cd49b2f2e43160389a86c8500ed340a39fd8e8af87a6ece520e97c666313fa75e4"
+    },
+    {
+      "method": "app_pause",
+      "requestId": 12345,
+      "timestamp": 1700000000,
+      "seq": 123456,
+      "random": 54321,
+      "protocol": 101,
+      "payload": "{\"dps\":{\"101\":\"{\\\"id\\\":12345,\\\"method\\\":\\\"app_pause\\\",\\\"params\\\":[]}\"},\"t\":1700000000}",
+      "frameHex": "312e300001e2400000d4316553f10000650060cd75d0cc7be588661f01a212fcb60d6beb2cc7abec7dfb460f123abaa8f7c174950ff9c97b5c47097cc7e28a84f5f7b4036ef94acb53409a50743b0fced697379d4f60bd55eecdfe9cb19f6d9db92c6fe72d9f5af7f916109a6e504183e2f0120dab6d9a"
+    },
+    {
+      "method": "app_charge",
+      "requestId": 12345,
+      "timestamp": 1700000000,
+      "seq": 123456,
+      "random": 54321,
+      "protocol": 101,
+      "payload": "{\"dps\":{\"101\":\"{\\\"id\\\":12345,\\\"method\\\":\\\"app_charge\\\",\\\"params\\\":[]}\"},\"t\":1700000000}",
+      "frameHex": "312e300001e2400000d4316553f10000650060cd75d0cc7be588661f01a212fcb60d6beb2cc7abec7dfb460f123abaa8f7c1744bea1931df5b068f37890f3aeddcf0c0573e91323ba0b8a61f216b31c0eca60904c155cd49b2f2e43160389a86c8500ed340a39fd8e8af87a6ece520e97c6663f1f09a90"
+    },
+    {
+      "method": "app_start",
+      "requestId": 12345,
+      "timestamp": 1700000000,
+      "seq": 123456,
+      "random": 54321,
+      "protocol": 101,
+      "payload": "{\"dps\":{\"101\":\"{\\\"id\\\":12345,\\\"method\\\":\\\"app_start\\\",\\\"params\\\":[]}\"},\"t\":1700000000}",
+      "frameHex": "312e300001e2400000d4316553f10000650060cd75d0cc7be588661f01a212fcb60d6beb2cc7abec7dfb460f123abaa8f7c17431c63b8d90d80da62d10d0ea220c20f850be9fb80043dd6430289b5092ba62909d4f60bd55eecdfe9cb19f6d9db92c6fe72d9f5af7f916109a6e504183e2f012bbee7958"
+    },
+    {
+      "method": "resume_segment_clean",
+      "requestId": 12345,
+      "timestamp": 1700000000,
+      "seq": 123456,
+      "random": 54321,
+      "protocol": 101,
+      "payload": "{\"dps\":{\"101\":\"{\\\"id\\\":12345,\\\"method\\\":\\\"resume_segment_clean\\\",\\\"params\\\":[]}\"},\"t\":1700000000}",
+      "frameHex": "312e300001e2400000d4316553f10000650070cd75d0cc7be588661f01a212fcb60d6beb2cc7abec7dfb460f123abaa8f7c174ea65e9b24084363ba691a52c1ef03e24cb80cea5024170452c6f14149dc1c06fbcd63b1f541733f90c001175e99ac234e211097fddeaa5933aab3101901b70acc6478b87525b20e9ff917243aa27d1bbbeb50140"
+    },
+    {
+      "method": "resume_zoned_clean",
+      "requestId": 12345,
+      "timestamp": 1700000000,
+      "seq": 123456,
+      "random": 54321,
+      "protocol": 101,
+      "payload": "{\"dps\":{\"101\":\"{\\\"id\\\":12345,\\\"method\\\":\\\"resume_zoned_clean\\\",\\\"params\\\":[]}\"},\"t\":1700000000}",
+      "frameHex": "312e300001e2400000d4316553f10000650060cd75d0cc7be588661f01a212fcb60d6beb2cc7abec7dfb460f123abaa8f7c174ea65e9b24084363ba691a52c1ef03e245dbcc6b648d81d6019775a3664fd87ada3a1363dcaf53a60f408f223582e73b352d7ad87a16b95ec3aa060eb4a3d7515240e8c68"
+    }
+  ],
+  "responses": [
+    {
+      "name": "ok",
+      "inner": {
+        "id": 12345,
+        "result": [
+          "ok"
+        ]
+      },
+      "frameHex": "312e300009fbf100002b676553f10100660050dda0109772aa1abdfb89131dcb2df389b6e7a7448328cc354089a0705943794942dc1e8069b74a9eb99c215678271f907b13cb7309ad252927b73059d0bf3b51abc0c714a51de1c4fc56bc5953f995c98b1d99d9"
+    },
+    {
+      "name": "status",
+      "inner": {
+        "id": 12345,
+        "result": [
+          {
+            "state": 10,
+            "in_cleaning": 3,
+            "in_returning": 0,
+            "battery": 80
+          }
+        ]
+      },
+      "frameHex": "312e300009fbf100002b676553f10100660090dda0109772aa1abdfb89131dcb2df389b6e7a7448328cc354089a0705943794942dc1e8069b74a9eb99c215678271f909629046ed9f992153e83ecb4ad75b6a8388e830efc266ecd86d1f21a8208945c1a46d698d7996b1ea98be12c25e9f00103d2be0e55d11df297961d985609656cf01405e1fc85411e59054f6411d8aa9939ef1676159e5b170d65f48b2dc247fcd2bf4fc5"
+    },
+    {
+      "name": "error",
+      "inner": {
+        "id": 12345,
+        "error": {
+          "code": -10007,
+          "message": "invalid status"
+        }
+      },
+      "frameHex": "312e300009fbf100002b676553f10100660080dda0109772aa1abdfb89131dcb2df389b6e7a7448328cc354089a0705943794942dc1e8069b74a9eb99c215678271f9074e2cd09a60e7dacef632220f5fc3fcd95851131643d298af7c0bade887e399c2657db0137a55844fbbcc690c7090b66095ba264846882a34913601ac6c21260399ed81b4ca92f059db9dad3016e831711fb6e8e"
+    },
+    {
+      "name": "unknown_method",
+      "inner": {
+        "id": 12345,
+        "result": "unknown_method"
+      },
+      "frameHex": "312e300009fbf100002b676553f10100660060dda0109772aa1abdfb89131dcb2df389b6e7a7448328cc354089a0705943794942dc1e8069b74a9eb99c215678271f909f7bbdc2bf551e6c9a0d9a93c51fa91dc492df43c83868a314850cc8fd10ac78399ed81b4ca92f059db9dad3016e8317b724e8cc"
+    }
+  ]
+}

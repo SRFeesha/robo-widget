@@ -1,0 +1,7 @@
+<!-- The key alone, its symbol cut out. Android colors it when themed icons are on. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#FF000000" android:fillType="evenOdd"
+        android:pathData="M44 30H64A13 13 0 0 1 77 43V63A13 13 0 0 1 64 76H44A13 13 0 0 1 31 63V43A13 13 0 0 1 44 30ZM40.00 45.50A1.5 1.5 0 0 1 42.29 44.23L54.29 51.73A1.5 1.5 0 0 1 54.29 54.27L42.29 61.77A1.5 1.5 0 0 1 40.00 60.50ZM58.7 46A1.8 1.8 0 0 1 62.3 46V60A1.8 1.8 0 0 1 58.7 60ZM65.2 46A1.8 1.8 0 0 1 68.8 46V60A1.8 1.8 0 0 1 65.2 60Z" />
+</vector>
