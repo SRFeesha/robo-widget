@@ -1,4 +1,4 @@
-# Roborock widget: design
+# Robo Widget: spec
 
 Status: built, and in use on one phone. Decisions marked (Ben) were made by the owner, Ben Marini; ask before changing them. The rest are open to better ideas.
 API calls, signatures, error codes and rate limits: [roborock-api.md](roborock-api.md). How the code is laid out: [architecture.md](architecture.md).
@@ -119,7 +119,7 @@ The card and keys take soft tints from the wallpaper (Material You). The orange 
 
 All are `system_accent2`.
 
-- **Colors must change with the wallpaper even when the app isn't running**, without periodic updates. So no system color is drawn into a bitmap (tested on an Android 16 emulator, not yet on a real phone).
+- **Colors must change with the wallpaper even when the app isn't running**, without periodic updates. So no system color is drawn into a bitmap (tested by changing the system colors on an Android 16 emulator; on a real phone, with Android 15, only that the tints show).
 - **Layers** (`CardPart` in `KeyArtwork.kt`), bottom to top, each the size of the whole card: card, shadow, outline, rim, face, pressed face, failed face, light, ink, fixed. All but the last are alpha-only shapes (one byte per pixel) that the launcher tints with a color resource (`res/color/widget_*.xml`, `res/color-night/` for card, shadow and outline), so light and dark switch in the launcher too. "Light" is the fade from `_50` over an idle face and the text on a failed key. "Fixed" is full color: the red key, emoji, the orange dot and the words after a success. A layer with nothing on it is left out. Ten is the most a Glance box holds.
 - **The halfway colors:** light outline and pressed face are `_200` at `lStar` 75 and 85; the dark outline is `_900` at half opacity, which over the shape's own black is exactly halfway to black. The shadow is one mask, black in dark mode and tinted `_500` in light mode to look like the weaker shadow.
 - **Size:** measured with `dumpsys appwidget` on a 1080x2400, 420dpi emulator, the busiest wide update seen was 9.7 MB, under Android's limit of 15.5 MB for that screen (six bytes per screen pixel). Each layer is capped at 560,000 pixels, so denser screens draw slightly below their own sharpness. An update holds one card per size the launcher asks for (two on a phone); with more, as on foldables, `maxCardPixels` draws them softer so the update still fits.

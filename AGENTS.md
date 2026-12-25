@@ -39,6 +39,15 @@ Release builds remove unused code and resources, so keep `assembleRealRelease` i
 - Pass `-s SERIAL` to `adb`, so an install never lands on the wrong device.
 - Known lint warnings: newer library versions exist, AES-ECB (the vacuum's protocol needs it), and a few KTX suggestions.
 
+## This repo is public
+
+Everything committed here can be read and copied by anyone, for good.
+
+- `main` is the only long-lived branch. Work on a branch, and merge or push only with the owner's OK.
+- Commit with a GitHub noreply address, never a personal or work email. Check with `git config user.email`. Leave signing off if the key carries a personal address.
+- Before a push, scan with `gitleaks git .`. Four known hits are fake: two in `DemoBackend.kt`, one in `ProtocolTest.kt`, one in `mqtt_vectors.json`.
+- gitleaks doesn't know private names. Also look for local paths, real room names, screenshots of a real account, and private package servers in lockfiles.
+
 ## Working here
 
 - Behavior changed? Update the spec in the same commit, and add a test that fails without the change.

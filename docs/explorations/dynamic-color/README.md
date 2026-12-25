@@ -9,7 +9,7 @@ On a phone, or anywhere scripts are blocked, open `../widget-dynamic-color-phone
 Colors come from Google's Material color library (Tonal Spot, Android's default style), using Android's `system_accent` steps at about today's lightness. A real phone may differ slightly. The wallpapers are drawn in code.
 
 ## What happens when the wallpaper changes
-Tested on 2026-12-25 on an Android 16 emulator (Pixel launcher), before the widget was changed, with a patched copy of the demo app and the system colors changed through settings. Not tested on a real phone.
+Tested on 2026-12-25 on an Android 16 emulator (Pixel launcher), before the widget was changed, with a patched copy of the demo app and the system colors changed through settings. Not repeated on a real phone.
 
 | | Color drawn into the bitmap (how the card worked then) | White shape, tinted by the launcher |
 | --- | --- | --- |
