@@ -23,6 +23,8 @@ One phone and one vacuum are shared. Before installing, check which build is on 
 
 - [ ] **`hue-build`: finish the Hue widget** (in the old private repo). *Already taken by the Philips Hue session.*
   - [ ] Build the home screen widget
+  - [ ] Then tap every key in the Hue demo on an emulator, in light and dark, and save a screenshot of each widget state in `docs/screenshots/hue/`
+  - [ ] Back up the Hue branches: on 2026-12-25 they were on one computer only. Push them to the private repo, with the owner's OK
   - [ ] Review the app screen and pairing (both built), then merge them into `philips-hue-widget`
   - [ ] Finish the before and after checks of the shared `widgetkit` module
   - [ ] Review by another model, and fix what is real
