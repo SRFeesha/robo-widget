@@ -32,6 +32,13 @@ One phone and one vacuum are shared. Before installing, check which build is on 
   - [x] Merge in `6208511`, the final Robo Widget code (checked in git, 2026-12-25)
   - [ ] Give a ready commit, and say what was tested where
 - [ ] **`hue-doc`: write a public page about the Hue widget**, `docs/hue.md`: what the keys do, the sending rules, the parts of the Hue API it uses. Write it from the private spec, without details of the owner's home. Recheck it against the ready commit.
+- [ ] **`install-script`: one safe way to install on the shared phone**, such as `scripts/install-phone.sh`. Worktrees keep files apart, but every build has the same app id, so each install replaces the last one.
+  - [ ] Takes the APK and the device serial, and refuses to guess between devices
+  - [ ] Keeps a note on the phone for each app: the build's sha256, commit, branch and time. It holds no names or account details
+  - [ ] Before installing, compares the app on the phone with that note and with the caller's last install. If someone else installed a build since, or there is no note, it stops and shows what is there. Only an explicit option replaces it
+  - [ ] Checks again before every retry, so a dropped cable can't hide someone else's install
+  - [ ] Installs with `install -r` so the login and settings stay, never uninstalls, and checks the sha256 afterwards
+  - [ ] Works for both widgets. Tested with two different builds on an emulator, then named in `AGENTS.md` as the only way to install on the phone
 
 ## Waits for `hue-build`
 
