@@ -31,7 +31,7 @@ One phone and one vacuum are shared. Before installing, check which build is on 
 
 ## Waits for `hue-build`
 
-- [ ] **`carry-over`: bring `hue/` and `widgetkit/` here** as one patch, `git diff 6208511 <ready commit>`, never with the old history
+- [ ] **`carry-over`: bring `hue/` and `widgetkit/` here**, with the move of `app/` to `robo/`, as one patch, `git diff 6208511 <ready commit>`, never with the old history. *Already taken by the session on the `hue-widget` branch, which also keeps this file up to date.*
   - [ ] Leave out `docs/superpowers/` and `hue-test/`
   - [ ] Read the whole diff as a stranger would. Run gitleaks, and search for personal and work details it can miss
   - [ ] Use screenshots from the demo only
