@@ -22,11 +22,15 @@ One phone and one vacuum are shared. Before installing, check which build is on 
 ## Can start now
 
 - [ ] **`hue-build`: finish the Hue widget** (in the old private repo). *Already taken by the Philips Hue session.*
+  - [ ] Build the home screen widget
   - [ ] Finish the app screen and the connection to the Bridge, then merge them into `philips-hue-widget`
+  - [ ] Finish the before and after checks of the shared `widgetkit` module
+  - [ ] Review by another model, and fix what is real
   - [ ] Confirm the result of the Bridge timer test
   - [ ] With the owner: pair with the real Bridge and try every key on real lights
   - [ ] Remove the test key from the Hue account
-  - [ ] Give a ready commit that contains `6208511`, and say what was tested where
+  - [x] Merge in `6208511`, the final Robo Widget code (checked in git, 2026-12-25)
+  - [ ] Give a ready commit, and say what was tested where
 - [ ] **`hue-doc`: write a public page about the Hue widget**, `docs/hue.md`: what the keys do, the sending rules, the parts of the Hue API it uses. Write it from the private spec, without details of the owner's home. Recheck it against the ready commit.
 
 ## Waits for `hue-build`
@@ -42,7 +46,7 @@ These can run at the same time:
 
 - [ ] **`two-widget-docs`:** README, AGENTS, PRODUCT, DESIGN and architecture cover both widgets and the new folders (`app/` becomes `robo/`)
 - [ ] **`checks`:** all tests, debug and release builds and lint for every module, and both demos on an emulator. Never run the real Hue app's Bridge search on an emulator: it reaches the real network
-- [ ] **`vacuum-test`:** only if Robo's sending code changed. See below
+- [ ] **`vacuum-test`:** run it once on the final build. The sending logic only moved, but `WidgetWork.kt` now uses helpers from `widgetkit`. See below
 - [ ] **`double-tap-gap`:** if Android kills the app right after a double tap on Play/Pause, before the second job starts, the clean just paused could resume (`WidgetWork.kt`). Rare, and accepted for now. Starting earlier would clash with the move to `robo/`. Needs `vacuum-test` afterwards
 
 ## Waits for everything above
