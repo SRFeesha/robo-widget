@@ -23,12 +23,12 @@ One phone and one vacuum are shared. Before installing, check which build is on 
 
 - [ ] **`hue-build`: finish the Hue widget** (in the old private repo). *Already taken by the Philips Hue session.*
   - [ ] Build the home screen widget
-  - [ ] Finish the app screen and the connection to the Bridge, then merge them into `philips-hue-widget`
+  - [ ] Review the app screen and pairing (both built), then merge them into `philips-hue-widget`
   - [ ] Finish the before and after checks of the shared `widgetkit` module
   - [ ] Review by another model, and fix what is real
-  - [ ] Confirm the result of the Bridge timer test
+  - [x] Bridge timer test: passed on the owner's real Bridge, 2026-12-25. A timer turned the lights off, and a second one could be cancelled
   - [ ] With the owner: pair with the real Bridge and try every key on real lights
-  - [ ] Remove the test key from the Hue account
+  - [ ] The owner removes the test key from the Hue account. The test script couldn't
   - [x] Merge in `6208511`, the final Robo Widget code (checked in git, 2026-12-25)
   - [ ] Give a ready commit, and say what was tested where
 - [ ] **`hue-doc`: write a public page about the Hue widget**, `docs/hue.md`: what the keys do, the sending rules, the parts of the Hue API it uses. Write it from the private spec, without details of the owner's home. Recheck it against the ready commit.
